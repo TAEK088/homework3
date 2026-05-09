@@ -1,0 +1,156 @@
+
+.resume-button {
+    position: absolute;
+    bottom: 30px;
+    left: 20px;
+    background-color: darkblue;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 10px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+
+.resume-button:hover {
+    background-color: black;
+}
+
+
+
+
+.projects-grid div {
+    background-color: #f0f0f0;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 4px 4px 10px gray;
+    transition: 0.3s;
+}
+
+
+.projects-grid div:hover {
+    transform: scale(1.02);
+    opacity: 0.95;
+}
+
+
+
+
+
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        display: grid;
+
+        grid-template-areas: 
+            "header header"
+            "nav main"
+            "footer footer";
+
+        grid-template-columns: 220px 1fr;
+        grid-template-rows: auto 1fr auto;
+        height: 100vh;
+    }
+
+    header {
+        grid-area: header;
+        background-color: lightgray;
+        padding: 20px;
+        text-align: center;
+    }
+
+
+
+nav {
+    grid-area: nav;
+    background-color: #eeeeee;
+    padding: 20px;
+    height: 100%;
+
+    position: relative;
+
+
+    display: flex;
+    flex-direction: column;
+
+
+    justify-content: flex-start;
+    align-items: flex-start;
+
+    gap: 10px;
+}
+
+
+
+main {
+    grid-area: main;
+    padding: 20px;
+    overflow-y: scroll;
+}
+
+
+
+footer {
+    grid-area: footer;
+    background-color: lightgray;
+    padding: 20px;
+    text-align: center;
+
+    position: relative;
+}
+
+
+.contact-info {
+    position: absolute;
+    right: 20px;
+    top: 20px;
+}
+
+
+img {
+    width: 300px;
+    height: auto;
+}
+
+
+h3 {
+    color: darkblue;
+    margin-top: 30px;
+}
+
+
+p{
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+
+table {
+    margin-top: 20px;
+    padding: 10px;
+}
+
+td, th {
+    padding: 10px;
+}
+
+
+
+.skills-container {
+    display : flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    margin-top: 20px;
+}
+
+
